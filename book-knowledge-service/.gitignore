@@ -5,6 +5,7 @@ __pycache__/
 storage/books/*.pdf
 storage/indexes/
 storage/exports/
+storage/crops/
 *.db
 *.db-shm
 *.db-wal
